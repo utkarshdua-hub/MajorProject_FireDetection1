@@ -1,0 +1,51 @@
+# ══════════════════════════════════════════
+#  FIRE DETECTION PROJECT — .gitignore
+# ══════════════════════════════════════════
+
+# Dataset (too large for GitHub)
+dataset/
+
+# Trained models (too large for GitHub)
+*.h5
+*.pt
+*.pth
+*.pkl
+*.onnx
+*.tflite
+*.pb
+
+# Virtual environment
+venv/
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Uploaded images (runtime folder)
+static/uploads/
+
+# Flask session / environment
+.env
+.flaskenv
+instance/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
